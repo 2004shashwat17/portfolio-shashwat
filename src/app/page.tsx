@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Download, Network, Route, BriefcaseBusiness } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 
 export default function Home() {
   return (
@@ -40,14 +40,17 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <div className="hero-system" aria-label="Career and technology system map">
-          <div className="orbit orbit-one" />
-          <div className="orbit orbit-two" />
-          <div className="system-core"><span>AI</span></div>
-          <div className="system-node node-one"><Route size={17} /><span>Journey</span></div>
-          <div className="system-node node-two"><BriefcaseBusiness size={17} /><span>Product</span></div>
-          <div className="system-node node-three"><Network size={17} /><span>Systems</span></div>
-          <div className="system-caption"><span>2022</span><i /><strong>2027+</strong></div>
+        <div className="hero-video" aria-label="Featured portfolio video">
+          <div className="hero-video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/XNiDoknTXpE?rel=0"
+              title="Shashwat Saxena portfolio video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+            />
+          </div>
+          <p><span>Featured video</span> My journey in AI &amp; technology</p>
         </div>
       </section>
 

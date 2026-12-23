@@ -19,6 +19,26 @@ export default function Home() {
             <a href="/resume.pdf" aria-label="Download resume"><Download size={16} /> Download Resume</a>
             <Link href="/contact">Contact Me</Link>
           </div>
+          <div className="hero-socials" aria-label="Social profiles">
+            <a href="https://www.linkedin.com/in/buildwithshashwat/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+              <span className="social-mark">in</span><span>LinkedIn</span>
+            </a>
+            <a href="https://github.com/2004shashwat17" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+              <span className="social-mark">GH</span><span>GitHub</span>
+            </a>
+            <a href="https://x.com/clientalio" target="_blank" rel="noopener noreferrer" aria-label="X profile">
+              <span className="social-mark">X</span><span>X</span>
+            </a>
+            <a href="https://www.youtube.com/@shashwatsaxena9628" target="_blank" rel="noopener noreferrer" aria-label="YouTube channel">
+              <span className="social-mark">YT</span><span>YouTube</span>
+            </a>
+            <a href="https://www.reddit.com/user/Intelligent-Video-16/" target="_blank" rel="noopener noreferrer" aria-label="Reddit profile">
+              <span className="social-mark">r/</span><span>Reddit</span>
+            </a>
+            <a href="https://codolio.com/profile/lpol5UMt" target="_blank" rel="noopener noreferrer" aria-label="Codolio profile">
+              <span className="social-mark">Co</span><span>Codolio</span>
+            </a>
+          </div>
         </div>
         <div className="hero-system" aria-label="Career and technology system map">
           <div className="orbit orbit-one" />
